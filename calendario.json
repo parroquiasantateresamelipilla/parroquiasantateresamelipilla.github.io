@@ -2,14 +2,6 @@
  "actualizado": "2026-11-29",
  "eventos": [
   {
-   "inicio": "2026-11-28T22:00:00.000Z",
-   "fecha": "2026-11-28",
-   "hora": "19:00",
-   "tipo": "Misa",
-   "lugar": "Templo parroquial",
-   "rec": true
-  },
-  {
    "inicio": "2026-11-29T12:00:00.000Z",
    "fecha": "2026-11-29",
    "hora": "09:00",
