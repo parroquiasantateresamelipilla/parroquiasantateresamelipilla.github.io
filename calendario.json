@@ -2,14 +2,6 @@
  "actualizado": "2026-11-28",
  "eventos": [
   {
-   "inicio": "2026-11-28T15:00:00.000Z",
-   "fecha": "2026-11-28",
-   "hora": "12:00",
-   "tipo": "Misa",
-   "lugar": "Capilla Huechún",
-   "rec": true
-  },
-  {
    "inicio": "2026-11-28T22:00:00.000Z",
    "fecha": "2026-11-28",
    "hora": "19:00",
@@ -807,6 +799,14 @@
    "hora": "19:00",
    "tipo": "Misa y Adoración al Santísimo",
    "lugar": "",
+   "rec": true
+  },
+  {
+   "inicio": "2027-01-29T22:00:00.000Z",
+   "fecha": "2027-01-29",
+   "hora": "19:00",
+   "tipo": "Liturgia",
+   "lugar": "Templo parroquial",
    "rec": true
   }
  ]
