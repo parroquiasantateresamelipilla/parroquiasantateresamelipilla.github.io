@@ -808,6 +808,14 @@
    "tipo": "Liturgia",
    "lugar": "Capilla San Francisco",
    "rec": true
+  },
+  {
+   "inicio": "2027-01-31T15:00:00.000Z",
+   "fecha": "2027-01-31",
+   "hora": "12:00",
+   "tipo": "Misa",
+   "lugar": "Templo parroquial",
+   "rec": true
   }
  ]
 }
