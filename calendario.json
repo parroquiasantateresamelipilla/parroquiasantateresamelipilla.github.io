@@ -74,19 +74,19 @@
    "rec": true
   },
   {
-   "inicio": "2026-12-06T13:15:00.000Z",
+   "inicio": "2026-12-06T13:30:00.000Z",
    "fecha": "2026-12-06",
-   "hora": "10:15",
+   "hora": "10:30",
    "tipo": "Misa y Adoración - Entrega de la Biblia",
    "lugar": "Capilla Huilco",
    "rec": true
   },
   {
-   "inicio": "2026-12-06T13:15:00.000Z",
+   "inicio": "2026-12-06T13:30:00.000Z",
    "fecha": "2026-12-06",
-   "hora": "10:15",
-   "tipo": "Misa y Adoración - Entrega de la Biblia",
-   "lugar": "Capilla Huilco",
+   "hora": "10:30",
+   "tipo": "Liturgia",
+   "lugar": "Capilla San Francisco",
    "rec": true
   },
   {
@@ -437,16 +437,16 @@
    "inicio": "2027-01-03T13:15:00.000Z",
    "fecha": "2027-01-03",
    "hora": "10:15",
-   "tipo": "Misa y Adoración",
-   "lugar": "Capilla Huilco",
+   "tipo": "Liturgia",
+   "lugar": "Capilla San Francisco",
    "rec": true
   },
   {
-   "inicio": "2027-01-03T13:15:00.000Z",
+   "inicio": "2027-01-03T13:30:00.000Z",
    "fecha": "2027-01-03",
-   "hora": "10:15",
-   "tipo": "Liturgia",
-   "lugar": "Capilla San Francisco",
+   "hora": "10:30",
+   "tipo": "Misa y Adoración",
+   "lugar": "Capilla Huilco",
    "rec": true
   },
   {
