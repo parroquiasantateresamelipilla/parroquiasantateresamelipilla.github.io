@@ -1,22 +1,6 @@
 {
- "actualizado": "2026-12-01",
+ "actualizado": "2026-12-02",
  "eventos": [
-  {
-   "inicio": "2026-12-01T22:00:00.000Z",
-   "fecha": "2026-12-01",
-   "hora": "19:00",
-   "tipo": "Misa",
-   "lugar": "Capilla Huechún",
-   "rec": false
-  },
-  {
-   "inicio": "2026-12-01T22:00:00.000Z",
-   "fecha": "2026-12-01",
-   "hora": "19:00",
-   "tipo": "Liturgia",
-   "lugar": "Templo parroquial",
-   "rec": false
-  },
   {
    "inicio": "2026-12-02T22:00:00.000Z",
    "fecha": "2026-12-02",
