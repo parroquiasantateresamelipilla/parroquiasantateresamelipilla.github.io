@@ -2,22 +2,6 @@
  "actualizado": "2026-12-05",
  "eventos": [
   {
-   "inicio": "2026-12-04T22:00:00.000Z",
-   "fecha": "2026-12-04",
-   "hora": "19:00",
-   "tipo": "Liturgia",
-   "lugar": "Capilla San Francisco",
-   "rec": false
-  },
-  {
-   "inicio": "2026-12-04T22:00:00.000Z",
-   "fecha": "2026-12-04",
-   "hora": "19:00",
-   "tipo": "Liturgia",
-   "lugar": "Templo parroquial",
-   "rec": true
-  },
-  {
    "inicio": "2026-12-05T09:30:00.000Z",
    "fecha": "2026-12-05",
    "hora": "06:30",
