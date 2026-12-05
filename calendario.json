@@ -2,14 +2,6 @@
  "actualizado": "2026-12-05",
  "eventos": [
   {
-   "inicio": "2026-12-05T09:30:00.000Z",
-   "fecha": "2026-12-05",
-   "hora": "06:30",
-   "tipo": "Rosario del Alba",
-   "lugar": "Capilla San Francisco",
-   "rec": false
-  },
-  {
    "inicio": "2026-12-05T20:00:00.000Z",
    "fecha": "2026-12-05",
    "hora": "17:00",
