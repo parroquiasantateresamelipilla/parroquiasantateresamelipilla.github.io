@@ -2,14 +2,6 @@
  "actualizado": "2026-12-06",
  "eventos": [
   {
-   "inicio": "2026-12-06T12:00:00.000Z",
-   "fecha": "2026-12-06",
-   "hora": "09:00",
-   "tipo": "Misa y Adoración",
-   "lugar": "Capilla El Bajo",
-   "rec": true
-  },
-  {
    "inicio": "2026-12-06T13:30:00.000Z",
    "fecha": "2026-12-06",
    "hora": "10:30",
