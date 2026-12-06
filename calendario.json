@@ -709,7 +709,7 @@
    "inicio": "2027-01-30T22:00:00.000Z",
    "fecha": "2027-01-30",
    "hora": "19:00",
-   "tipo": "Misa",
+   "tipo": "Misa + Bautizo Adulto",
    "lugar": "Templo parroquial",
    "rec": true
   },
@@ -767,6 +767,14 @@
    "hora": "19:00",
    "tipo": "Misa y Adoración al Santísimo",
    "lugar": "",
+   "rec": true
+  },
+  {
+   "inicio": "2027-02-05T22:00:00.000Z",
+   "fecha": "2027-02-05",
+   "hora": "19:00",
+   "tipo": "Liturgia",
+   "lugar": "Templo parroquial",
    "rec": true
   }
  ]
