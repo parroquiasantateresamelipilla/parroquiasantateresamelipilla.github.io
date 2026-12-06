@@ -1,14 +1,6 @@
 {
- "actualizado": "2026-12-05",
+ "actualizado": "2026-12-06",
  "eventos": [
-  {
-   "inicio": "2026-12-05T20:00:00.000Z",
-   "fecha": "2026-12-05",
-   "hora": "17:00",
-   "tipo": "Liturgia y adoración",
-   "lugar": "Capilla Huechún",
-   "rec": true
-  },
   {
    "inicio": "2026-12-05T22:00:00.000Z",
    "fecha": "2026-12-05",
