@@ -744,6 +744,14 @@
    "tipo": "Misa y Adoración",
    "lugar": "Capilla Huilco",
    "rec": true
+  },
+  {
+   "inicio": "2027-02-07T15:00:00.000Z",
+   "fecha": "2027-02-07",
+   "hora": "12:00",
+   "tipo": "Misa",
+   "lugar": "Templo parroquial",
+   "rec": true
   }
  ]
 }
