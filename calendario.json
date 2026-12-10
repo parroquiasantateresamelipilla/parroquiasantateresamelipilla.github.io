@@ -720,6 +720,14 @@
    "tipo": "Misa",
    "lugar": "Templo parroquial",
    "rec": true
+  },
+  {
+   "inicio": "2027-02-10T22:00:00.000Z",
+   "fecha": "2027-02-10",
+   "hora": "19:00",
+   "tipo": "Misa",
+   "lugar": "Templo parroquial",
+   "rec": true
   }
  ]
 }
