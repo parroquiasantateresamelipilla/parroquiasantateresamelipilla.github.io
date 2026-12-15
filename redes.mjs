@@ -6,7 +6,10 @@ import { writeFileSync, readFileSync, existsSync, mkdirSync, readdirSync, unlink
 import { createHash } from 'node:crypto';
 
 const MAX = 8;
-const TOKEN = (process.env.META_TOKEN || '').trim();
+// Se toma solo la clave (EAA…), aunque se haya pegado con comillas, saltos de línea u otro texto
+const PEGADO = process.env.META_TOKEN || '';
+const TOKEN = (PEGADO.replace(/\s+/g, '').match(/EAA[A-Za-z0-9]{40,}/) || [''])[0];
+if (PEGADO && !TOKEN) console.log(`::warning::META_TOKEN no contiene una clave de Meta válida (tiene ${PEGADO.length} caracteres). Se usa Behold.`);
 const GRAPH = process.env.GRAPH_URL || 'https://graph.facebook.com';
 const leer = f => JSON.parse(readFileSync(f, 'utf8'));
 const prev = existsSync('redes.json') ? leer('redes.json') : { posts: [] };
