@@ -680,8 +680,8 @@ function render(d){
   var du=safeUrl(g.donaciones);$('donar').hidden=!du;$('v-donHero').hidden=!du;if(du){$('v-donLink').href=du;$('v-donHero').href=du}
   $('v-donTexto').textContent=g.donacionesTexto||'';
   var po=$('v-posts');po.textContent='';var manual=IGPOSTS&&IGPOSTS.length?[]:(d.publicaciones||[]);
-  (IGPOSTS||[]).slice(0,4).forEach(function(x){var a=el('a','post');a.href=x.url;a.target='_blank';a.rel='noopener';var im=el('img','pimg');im.src=x.img;im.alt='';im.loading='lazy';a.appendChild(im);
-    var bd=el('div','pbody');bd.appendChild(el('span','pmeta','Instagram · '+x.fecha));var cp=el('p',null,x.texto);cp.className='pcap';bd.appendChild(cp);bd.appendChild(el('span','pmore','Ver en Instagram'));a.appendChild(bd);po.appendChild(a)});
+  (IGPOSTS||[]).slice(0,4).forEach(function(x){var a=el('a','post');a.href=x.url;a.target='_blank';a.rel='noopener';if(x.img){var im=el('img','pimg');im.src=x.img;im.alt='';im.loading='lazy';a.appendChild(im)}else{var ph=el('div','pph');ph.innerHTML=ICONS[x.red]||ICONS.Otra;a.appendChild(ph)}
+    var bd=el('div','pbody');bd.appendChild(el('span','pmeta',x.red+' · '+x.fecha));var cp=el('p',null,x.texto);cp.className='pcap';bd.appendChild(cp);bd.appendChild(el('span','pmore','Ver en '+x.red));a.appendChild(bd);po.appendChild(a)});
   manual.forEach(function(x){var url=safeUrl(x.url);var a=el(url?'a':'div','post');if(url){a.href=url;a.target='_blank';a.rel='noopener'}
     if(safeImg(x.imagen)){var im=el('img','pimg');im.src=x.imagen;im.alt='';a.appendChild(im)}else{var ph=el('div','pph');ph.innerHTML=ICONS[x.red]||ICONS.Otra;a.appendChild(ph)}
     var bd=el('div','pbody');bd.appendChild(el('span','pmeta',[x.red,x.fecha].filter(Boolean).join(' · ')));bd.appendChild(el('p',null,x.texto));if(url)bd.appendChild(el('span','pmore','Ver publicación'));a.appendChild(bd);po.appendChild(a)});
@@ -742,7 +742,7 @@ function extraerActividades(posts){var out=[],hoy=hoyISO(),vistos={};
     var titulo=segs[0]||(lineas[0]||'').replace(/[¡!]/g,'').trim();titulo=titulo.charAt(0).toUpperCase()+titulo.slice(1);if(titulo.length>90)titulo=titulo.slice(0,88).replace(/\s+\S*$/,'')+'…';
     var texto=lineas.slice(1).join(' ');if(texto.length>200)texto=texto.slice(0,198).replace(/\s+\S*$/,'')+'…';
     var k=titulo.toLowerCase();if(vistos[k])return;vistos[k]=1;
-    out.push({ini:ini,fin:fin,hora:hora,titulo:titulo,texto:texto,url:safeUrl(p.permalink),fuente:'Instagram'})});
+    out.push({ini:ini,fin:fin,hora:hora,titulo:titulo,texto:texto,url:safeUrl(p.permalink),fuente:p.red||'Instagram'})});
   return out}
 function actividadesDelDia(d,f){var out=[],vist={};
   if(calOk()){todosEventos().filter(function(e){return e.fecha===f}).forEach(function(e){var k=(e.hora||'')+'|'+e.tipo.toLowerCase();if(vist[k])return;vist[k]=1;out.push({hora:e.hora||'',titulo:e.tipo,lugar:e.lugar||'',inicio:e.inicio})})}
@@ -776,10 +776,14 @@ function renderAvisos(d){var av=$('v-avisos');av.textContent='';var hoy=hoyISO()
       dv.appendChild(el('h3',null,a.titulo));if(a.texto)dv.appendChild(el('p',null,a.texto));
       if(a.url){var l=el('a','pmore','Ver publicación');l.href=a.url;l.target='_blank';l.rel='noopener';dv.appendChild(l)}}
     ar.appendChild(dv);av.appendChild(ar)})}
-function loadIG(){var g=DATA.general;if(g.instagramFeed===undefined||g.instagramFeed==='')g.instagramFeed='https://feeds.behold.so/ouHf98n7bNYaCCKb5w8p';var u=safeUrl(g.instagramFeed);if(!u)return;fetch(u).then(function(r){return r.json()}).then(function(j){var ps=Array.isArray(j)?j:(j.posts||[]);
-  IGRAW=ps;IGPOSTS=ps.slice(0,4).map(function(p){var sz=p.sizes||{};var img=(sz.medium&&sz.medium.mediaUrl)||(sz.large&&sz.large.mediaUrl)||p.thumbnailUrl||p.mediaUrl;
-    var dt=p.timestamp?new Date(p.timestamp):null;return {url:p.permalink,img:img,texto:p.prunedCaption||p.caption||'',fecha:dt?dt.getDate()+' '+MESES[dt.getMonth()]:''}}).filter(function(x){return x.img&&safeUrl(x.url)});
-  if(!draft)render(DATA)}).catch(function(){})}
+/* Publicaciones: redes.json se renueva cada hora (.github/workflows/redes.yml); si aún no existe, se lee Behold directamente */
+function loadIG(){fetch('redes.json?v='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){if(!j.posts||!j.posts.length)throw 0;usarPosts(j.posts)}).catch(function(){
+  if(IGRAW)return;var u=safeUrl(DATA.general.instagramFeed||'https://feeds.behold.so/ouHf98n7bNYaCCKb5w8p');if(!u)return;
+  fetch(u).then(function(r){return r.json()}).then(function(j){usarPosts(Array.isArray(j)?j:(j.posts||[]))}).catch(function(){})})}
+function usarPosts(ps){IGRAW=ps;IGPOSTS=ps.map(function(p){var sz=p.sizes||{};var img=p.img||(sz.medium&&sz.medium.mediaUrl)||(sz.large&&sz.large.mediaUrl)||p.thumbnailUrl||p.mediaUrl||'';
+    var dt=p.timestamp?new Date(p.timestamp):null;return {red:p.red||'Instagram',url:p.permalink,img:safeImg(img),texto:p.prunedCaption||p.caption||'',fecha:dt?dt.getDate()+' '+MESES[dt.getMonth()]:''}}).filter(function(x){return safeUrl(x.url)&&(x.img||x.texto)}).slice(0,4);
+  if(!draft)render(DATA)}
+setInterval(function(){if(DATA&&!draft)loadIG()},36e5);
 fetch('calendario.json?v='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(c){if(c){CAL=c;if(DATA&&!draft)render(DATA)}}).catch(function(){});
 fetch('actividades.json?v='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(c){if(c&&c.eventos){ACT=c;if(DATA&&!draft)render(DATA)}}).catch(function(){});
 fetch('data.json?v='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){DATA=conDefaults(d);render(DATA);loadFb();loadIG();if(location.hash==='#admin')openEditor();else if(!PAGE)setTimeout(function(){mostrarPopup(false)},1200)}).catch(function(){$('v-bienvenida').textContent='No se pudo cargar la información. Recarga la página.'});
