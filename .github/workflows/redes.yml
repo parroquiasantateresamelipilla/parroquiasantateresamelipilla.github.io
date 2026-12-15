@@ -1,0 +1,32 @@
+name: Redes sociales
+
+on:
+  schedule:
+    # cada 1 hora
+    - cron: '23 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: node redes.mjs
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+      - name: Guardar cambios
+        run: |
+          if [ -n "$(git status --porcelain redes.json redes)" ]; then
+            git config user.name "Redes sociales"
+            git config user.email "actions@users.noreply.github.com"
+            git add -A redes.json redes
+            git commit -m "Redes sociales $(TZ=America/Santiago date '+%F %H:%M')"
+            git pull --rebase
+            git push
+          fi
