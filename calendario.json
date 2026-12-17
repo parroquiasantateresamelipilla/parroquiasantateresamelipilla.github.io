@@ -210,9 +210,9 @@
    "rec": true
   },
   {
-   "inicio": "2027-01-02T15:00:00.000Z",
+   "inicio": "2027-01-02T20:00:00.000Z",
    "fecha": "2027-01-02",
-   "hora": "12:00",
+   "hora": "17:00",
    "tipo": "Misa y adoración",
    "lugar": "Capilla Huechún",
    "rec": true
@@ -685,6 +685,14 @@
    "inicio": "2027-02-14T15:00:00.000Z",
    "fecha": "2027-02-14",
    "hora": "12:00",
+   "tipo": "Misa",
+   "lugar": "Templo parroquial",
+   "rec": true
+  },
+  {
+   "inicio": "2027-02-16T22:00:00.000Z",
+   "fecha": "2027-02-16",
+   "hora": "19:00",
    "tipo": "Misa",
    "lugar": "Templo parroquial",
    "rec": true
