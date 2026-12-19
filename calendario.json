@@ -1,14 +1,6 @@
 {
- "actualizado": "2026-12-18",
+ "actualizado": "2026-12-19",
  "eventos": [
-  {
-   "inicio": "2026-12-18T22:00:00.000Z",
-   "fecha": "2026-12-18",
-   "hora": "19:00",
-   "tipo": "Liturgia",
-   "lugar": "Templo parroquial",
-   "rec": true
-  },
   {
    "inicio": "2026-12-19T13:30:00.000Z",
    "fecha": "2026-12-19",
