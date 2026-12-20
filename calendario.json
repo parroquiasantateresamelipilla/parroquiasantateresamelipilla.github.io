@@ -42,12 +42,28 @@
    "rec": false
   },
   {
+   "inicio": "2026-12-22T21:00:00.000Z",
+   "fecha": "2026-12-22",
+   "hora": "18:00",
+   "tipo": "Confesiones",
+   "lugar": "Templo parroquial",
+   "rec": false
+  },
+  {
    "inicio": "2026-12-22T22:00:00.000Z",
    "fecha": "2026-12-22",
    "hora": "19:00",
    "tipo": "Misa",
    "lugar": "Templo parroquial",
    "rec": true
+  },
+  {
+   "inicio": "2026-12-23T21:00:00.000Z",
+   "fecha": "2026-12-23",
+   "hora": "18:00",
+   "tipo": "Confesiones",
+   "lugar": "Templo parroquial",
+   "rec": false
   },
   {
    "inicio": "2026-12-23T22:00:00.000Z",
