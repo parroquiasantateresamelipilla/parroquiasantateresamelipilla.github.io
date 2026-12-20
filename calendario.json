@@ -1,14 +1,6 @@
 {
- "actualizado": "2026-12-19",
+ "actualizado": "2026-12-20",
  "eventos": [
-  {
-   "inicio": "2026-12-19T20:00:00.000Z",
-   "fecha": "2026-12-19",
-   "hora": "17:00",
-   "tipo": "Liturgia",
-   "lugar": "Capilla Huechún",
-   "rec": true
-  },
   {
    "inicio": "2026-12-19T22:00:00.000Z",
    "fecha": "2026-12-19",
