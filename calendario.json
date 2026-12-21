@@ -1,14 +1,6 @@
 {
- "actualizado": "2026-12-20",
+ "actualizado": "2026-12-21",
  "eventos": [
-  {
-   "inicio": "2026-12-20T15:00:00.000Z",
-   "fecha": "2026-12-20",
-   "hora": "12:00",
-   "tipo": "Misa",
-   "lugar": "Templo parroquial",
-   "rec": true
-  },
   {
    "inicio": "2026-12-21T22:00:00.000Z",
    "fecha": "2026-12-21",
@@ -660,6 +652,14 @@
   {
    "inicio": "2027-02-19T22:00:00.000Z",
    "fecha": "2027-02-19",
+   "hora": "19:00",
+   "tipo": "Misa",
+   "lugar": "Templo parroquial",
+   "rec": true
+  },
+  {
+   "inicio": "2027-02-20T22:00:00.000Z",
+   "fecha": "2027-02-20",
    "hora": "19:00",
    "tipo": "Misa",
    "lugar": "Templo parroquial",
