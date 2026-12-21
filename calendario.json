@@ -664,6 +664,14 @@
    "tipo": "Misa",
    "lugar": "Templo parroquial",
    "rec": true
+  },
+  {
+   "inicio": "2027-02-21T15:00:00.000Z",
+   "fecha": "2027-02-21",
+   "hora": "12:00",
+   "tipo": "Misa",
+   "lugar": "Templo parroquial",
+   "rec": true
   }
  ]
 }
