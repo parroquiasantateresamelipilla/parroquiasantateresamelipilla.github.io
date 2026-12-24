@@ -354,9 +354,9 @@
    "rec": true
   },
   {
-   "inicio": "2027-01-23T15:00:00.000Z",
+   "inicio": "2027-01-23T19:45:00.000Z",
    "fecha": "2027-01-23",
-   "hora": "12:00",
+   "hora": "16:45",
    "tipo": "Liturgia",
    "lugar": "Capilla Huechún",
    "rec": true
@@ -434,9 +434,9 @@
    "rec": true
   },
   {
-   "inicio": "2027-01-30T15:00:00.000Z",
+   "inicio": "2027-01-30T20:00:00.000Z",
    "fecha": "2027-01-30",
-   "hora": "12:00",
+   "hora": "17:00",
    "tipo": "Liturgia",
    "lugar": "Capilla Huechún",
    "rec": true
