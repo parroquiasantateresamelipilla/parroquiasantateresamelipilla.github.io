@@ -1,22 +1,6 @@
 {
- "actualizado": "2026-12-23",
+ "actualizado": "2026-12-24",
  "eventos": [
-  {
-   "inicio": "2026-12-23T21:00:00.000Z",
-   "fecha": "2026-12-23",
-   "hora": "18:00",
-   "tipo": "Confesiones",
-   "lugar": "Templo parroquial",
-   "rec": false
-  },
-  {
-   "inicio": "2026-12-23T22:00:00.000Z",
-   "fecha": "2026-12-23",
-   "hora": "19:00",
-   "tipo": "Liturgia",
-   "lugar": "Templo parroquial",
-   "rec": true
-  },
   {
    "inicio": "2026-12-24T21:30:00.000Z",
    "fecha": "2026-12-24",
