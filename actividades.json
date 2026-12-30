@@ -88,6 +88,14 @@
    "tipo": "Encuentro catequistas niños centro",
    "lugar": "",
    "rec": true
+  },
+  {
+   "inicio": "2027-03-02T23:00:00.000Z",
+   "fecha": "2027-03-02",
+   "hora": "20:00",
+   "tipo": "Consejo Parroquial",
+   "lugar": "",
+   "rec": true
   }
  ]
 }
