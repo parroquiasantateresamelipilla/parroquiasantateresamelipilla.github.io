@@ -26,14 +26,6 @@
    "rec": true
   },
   {
-   "inicio": "2027-01-07T23:00:00.000Z",
-   "fecha": "2027-01-07",
-   "hora": "20:00",
-   "tipo": "Reunión de Coros",
-   "lugar": "",
-   "rec": true
-  },
-  {
    "inicio": "2027-01-08T15:00:00.000Z",
    "fecha": "2027-01-08",
    "hora": "12:00",
