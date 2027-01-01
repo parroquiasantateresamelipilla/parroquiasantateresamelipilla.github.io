@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31",
+ "actualizado": "2027-01-01",
  "eventos": [
   {
    "inicio": "2027-01-05T23:00:00.000Z",
@@ -95,6 +95,22 @@
    "hora": "20:00",
    "tipo": "Consejo Parroquial",
    "lugar": "",
+   "rec": true
+  },
+  {
+   "inicio": "2027-03-03T23:00:00.000Z",
+   "fecha": "2027-03-03",
+   "hora": "20:00",
+   "tipo": "Encuentro Bautismal: Padres y Padrinos",
+   "lugar": "",
+   "rec": true
+  },
+  {
+   "inicio": "2027-03-03T23:00:00.000Z",
+   "fecha": "2027-03-03",
+   "hora": "20:00",
+   "tipo": "Encuentro padres primera Comunión",
+   "lugar": "Capilla Huechún",
    "rec": true
   }
  ]
